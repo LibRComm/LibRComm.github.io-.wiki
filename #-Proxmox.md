@@ -1,2 +1,2 @@
 - [Installation](Proxmox-Installation)
-- [Configurer une IP statique] (Proxmox-Configurer une IP statique)
+- [Proxmox-Configurer une IP statique] (Proxmox-Configurer-une-IP-statique)
