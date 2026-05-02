@@ -5,3 +5,5 @@
 [Proxmox Création d'un utilisateur PAM](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Cr%C3%A9ation-d'un-utilisateur-PAM)
 
 [Proxmox Mettre à jour les dépôts sans souscription](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Mettre-%C3%A0-jour-les-d%C3%A9p%C3%B4ts-sans-souscription)
+
+[Proxmox Importer le certificat dans son navigateur](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Importer-le-certificat-dans-son-navigateur)
