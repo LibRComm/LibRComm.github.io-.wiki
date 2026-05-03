@@ -47,4 +47,10 @@ Sélectionner votre machine virtuelle OPNense, cliquez sur **Hardware**, sur **A
 ## Installation d'OPNsense:
 
 
+Démarrer votre vm. laisser le processus d'installation se faire puis Puis, arrivé sur une interface similaire à celle ci-dessous. Connectez-vous à l'aide du login **installer** et du mot de passe **opnsense**. Attention, le clavier est en QWERTY pour le moment. 
+
+L'assistant d'installation s'affiche désormais à l'écran. Sélectionner la disposition du clavier **French (accent keys)** en appuyant sur Entrée ou barre d'espace deux fois.
+
+
+
 
