@@ -28,6 +28,8 @@ Apporter les modifications souhaitées, dans notre cas, je vais juste changer le
 
 <img width="770" height="278" alt="b821e082b57244169df7788a718887e6" src="https://github.com/user-attachments/assets/e5f1d0ab-ff2e-46b9-bb60-f9a9706b7ed9" />
 
+Ne pas oublier de reproduire l'opération pour autoriser Unbound DNS qui écoute sur le port 53.
+
 
 A présent, il faut désactiver les 2 règles générées automatiquement qui sont trop permissives en cliquant sur les petites flèches en début de ligne.
 
