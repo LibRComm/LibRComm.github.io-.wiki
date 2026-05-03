@@ -18,3 +18,10 @@ Pour ce faire:
 <img width="709" height="407" alt="72170e471104499fb337d9a8dcb44291" src="https://github.com/user-attachments/assets/c31c09ab-2ffe-4687-959a-73286c477a5f" />
 <img width="701" height="402" alt="2fadab001d954a59a9a4eb20f21c6795" src="https://github.com/user-attachments/assets/7b1f936a-98d5-4a1d-afdf-c5bbc570ea88" />
 <img width="811" height="348" alt="813e9396e6074de78722b2bf4b467947" src="https://github.com/user-attachments/assets/5f66b447-a03c-48a2-90b6-e21e025fccf5" />
+
+Dupliquer la règle puis modifier la afin d'y ajouter l'adresse IPv6 du serveur DNS.
+
+<img width="812" height="203" alt="fe0ae5a58bbb40b5ad111a64942464c9" src="https://github.com/user-attachments/assets/bae2e202-13cf-430e-a5bf-333de3482e06" />
+
+
+
