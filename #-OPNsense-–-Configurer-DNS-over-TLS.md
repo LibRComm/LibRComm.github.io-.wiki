@@ -2,7 +2,8 @@ Actuellement, les requêtes DNS sont envoyées en clair sur le réseau. Cela sig
 
 Pour améliorer la confidentialité et l’intégrité de ces requêtes, nous pouvons utiliser le protocole DNS over TLS (DoT), qui permet de chiffrer les communications DNS entre le client et le résolveur.
 
-Pour ce faire:
+## Activer DNS over TLS:
+
 * Aller dans l'onglet **Services**, **Unbound**, sélectionner **DNS sur TLS** puis cliquer sur **"+"**.
 
 <img width="991" height="522" alt="84731d0fd91a44689b2c1dadd6d0c232" src="https://github.com/user-attachments/assets/551eaa7a-4148-43bf-bf6a-dd4ded620e99" />
