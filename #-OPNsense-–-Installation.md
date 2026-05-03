@@ -91,3 +91,5 @@ Retirer le média d'installation dans les paramètres Hardware de votre vm puis 
 
 <img width="581" height="325" alt="94bff017616b4e77b7f8051d73f458d1" src="https://github.com/user-attachments/assets/218dbca4-4fca-4cf3-9000-63b0e1993076" />
 
+
+
