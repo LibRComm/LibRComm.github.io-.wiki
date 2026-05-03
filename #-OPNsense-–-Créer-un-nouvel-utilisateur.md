@@ -1,4 +1,4 @@
-Pour créer, ajouter des utilisateurs dans la console d'OPNsense, aller dans la partie **Système**, **Utilisateurs** et cliquer sur **+**.
+Pour créer, ajouter des utilisateurs dans la console d'OPNsense, aller dans la partie **Système**, **Utilisateurs** et cliquer sur **"+"**.
 
 <img width="1004" height="258" alt="9b773832dc6642d19f15f28a0cb36307" src="https://github.com/user-attachments/assets/d72176ba-3cb7-4ac0-b406-f772a22b050b" />
 
