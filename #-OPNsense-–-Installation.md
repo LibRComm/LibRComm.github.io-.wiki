@@ -109,6 +109,10 @@ Faites ensuite le choix **1** et appuyer sur **Entrée** pour associer les carte
 
 Dans un 1er temps, l'assistant propose de configurer une agrégation de liens et des VLANs, indiquez **n** pour refuser, et à chaque fois, valider votre réponse avec **Entrée**. 
 
-<img width="1005" height="637" alt="f007601e63104fdaad6438482ae5bb03" src="https://github.com/user-attachments/assets/10475527-85bb-4c99-90ca-07681f65d989" />
+<img width="1013" height="638" alt="e4cb2a4effdb43048822b7abe1942207" src="https://github.com/user-attachments/assets/efbd09c7-e582-40ff-b991-34d617139326" />
 
+Il faut à présent, associer les interfaces (vtnet 0 et vtnet 1) aux interfaces Wan et Lan. Vous pouvez vérifier les adresses MAC des cartes dans la partie **Hardware** de votre vm ou choisir l'auto-détection. 
+Dans mon cas, la vtnet 0 correspond bien à mon vmbr0, je peux donc entrer directement le nom de mon interface **vtnet 0** comme interface **WAN** dans le shell d'OPNsense et appuyer sur **Entrée**.
+
+<img width="1065" height="271" alt="06aa977f2a264f31b3e72876ce4496b1" src="https://github.com/user-attachments/assets/f4e2c25b-aecb-4131-b793-ee1a9e2c32dd" />
 
