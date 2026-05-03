@@ -79,5 +79,12 @@ OPNsense s'installe.
 
 <img width="886" height="250" alt="04a0b5b6f68245328573b9e44318a4b4" src="https://github.com/user-attachments/assets/0d2fcf5a-d223-47ea-bb74-87986d184ab6" />
 
+Changer à présent le mot de passe root par défaut par un mot de passe sécurisé.
+
+<img width="566" height="228" alt="c8c2804ff72e412489d219302d7fda67" src="https://github.com/user-attachments/assets/510c44d9-a790-454e-8265-6dcf0ec34510" />
+
+Sélectionner enfin **Complete Install** puis valider en cliquant sur **OK**.
+
+<img width="711" height="302" alt="4e96000f922c4a4baa564f1417e42784" src="https://github.com/user-attachments/assets/b2281f17-0c7b-4bec-aa53-0a4467e1ca3a" />
 
 
