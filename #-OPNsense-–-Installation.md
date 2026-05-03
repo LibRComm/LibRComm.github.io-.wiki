@@ -95,3 +95,20 @@ Retirer le média d'installation dans les paramètres Hardware de votre vm puis 
 <img width="843" height="353" alt="e57aa4aa30654692bf79a9f493c281c0" src="https://github.com/user-attachments/assets/5c9f8150-372b-46c3-918f-aca0c40b4d6e" />
 
 
+
+***
+
+
+## Associer les interfaces réseau:
+
+Se connecter avec votre l'identifiant root et le mot de passe créé précédemment.
+
+Faites ensuite le choix **1** et appuyer sur **Entrée** pour associer les cartes réseau de la vm aux interfaces d'OPNsense.
+
+<img width="1020" height="635" alt="4e1b780104e64ad8974b7128c8c4c40a" src="https://github.com/user-attachments/assets/873422bc-2a91-429d-b5f3-707221c71725" />
+
+Dans un 1er temps, l'assistant propose de configurer une agrégation de liens et des VLANs, indiquez **n** pour refuser, et à chaque fois, valider votre réponse avec **Entrée**. 
+
+<img width="1005" height="637" alt="f007601e63104fdaad6438482ae5bb03" src="https://github.com/user-attachments/assets/10475527-85bb-4c99-90ca-07681f65d989" />
+
+
