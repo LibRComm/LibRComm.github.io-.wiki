@@ -58,5 +58,13 @@ Se positionner sur **Continue with fr.acc.kdb keymap** puis appuyer sur **Entré
 <img width="940" height="510" alt="525fcb6e95c24c33a8b30bb7d908749b" src="https://github.com/user-attachments/assets/d2ec022a-efec-4337-9d0b-0232d4185aba" />
 
 
+Laisser le choix par défaut **Install (ZFS)** puis appuyer sur **Entrée**.
+
+<img width="696" height="429" alt="31b5a65bdd73460e9ff0851ab22bc679" src="https://github.com/user-attachments/assets/5e582810-cda9-475a-a9ea-22580ab4823c" />
+
+Si vous n'avez qu'un disque donc pas de redondance, laisser à nouveau le choix par défaut **stripe**.
+
+<img width="669" height="329" alt="65cfddd450254b48800492412cc586ec" src="https://github.com/user-attachments/assets/1d42d60a-616b-42f1-8de4-0fe20dea9a77" />
+
 
 
