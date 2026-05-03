@@ -145,4 +145,9 @@ Pour le moment notre interface WAN n'a pas d'adresse IP. Pour en definir une, il
 <img width="897" height="569" alt="f383ba0178a049a298e74ffc69eb5e76" src="https://github.com/user-attachments/assets/5d77a832-7d80-4604-a67a-24b3e4bd1760" />
 
 
+* Modifier l'adresse IP de votre interface LAN et activer le DHCP en sélectionnant à nouveau l'option **2** puis l'interface **LAN**. Entrer votre range DHCP et n'activer pas de gateway sur cette interface, ce sera l'interface par WAN par défaut.
+
+<img width="887" height="574" alt="7b0b21351fa54259988d655c962123ef" src="https://github.com/user-attachments/assets/7c9b366c-6b8a-45e2-a937-6dbac96a3370" />
+
+
 
