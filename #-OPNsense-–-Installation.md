@@ -124,6 +124,17 @@ Appliquer les changements.
 
 <img width="926" height="248" alt="e341b17ef2ab4783a9c5bf223da5cdc7" src="https://github.com/user-attachments/assets/b7a3e605-0fa1-4a06-ada2-c24af206d024" />
 
+Définissez une adresse IP pour votre interface WAN:
+
+Pour le moment notre interface WAN n'a pas d'adresse IP. Pour en definir une, il faut sélectionner l'option **2** _**Set interface IP address**_ et suivre les étapes comme ci-dessous. Vous pouvez configurer votre interface en DHCP ou la fixer (ce qui est recommandé).
+
+<img width="897" height="569" alt="f383ba0178a049a298e74ffc69eb5e76" src="https://github.com/user-attachments/assets/5d77a832-7d80-4604-a67a-24b3e4bd1760" />
+
+
+Modifier l'adresse IP de votre interface LAN et activer le DHCP en sélectionnant à nouveau l'option **2** puis l'interface **LAN**. Entrer votre range DHCP et n'activer pas de gateway sur cette interface, ce sera l'interface par WAN par défaut.
+
+<img width="887" height="574" alt="7b0b21351fa54259988d655c962123ef" src="https://github.com/user-attachments/assets/7c9b366c-6b8a-45e2-a937-6dbac96a3370" />
+
 
 
 ***
@@ -138,16 +149,7 @@ Depuis la vm ONPsense, entrer l'option **8** puis la commande : _**pfctl -d**_.
 <img width="926" height="345" alt="b4ac2982-f137-4316-a700-869c7bc0a47b" src="https://github.com/user-attachments/assets/2353363c-a387-4de4-9f41-0c31380708be" />
 
 
-* Définir une adresse IP pour notre interface WAN:
 
-Pour le moment notre interface WAN n'a pas d'adresse IP. Pour en definir une, il faut sélectionner l'option **2** _**Set interface IP address**_ et suivre les étapes comme ci-dessous. Vous pouvez configurer votre interface en DHCP ou la fixer (ce qui est recommandé).
-
-<img width="897" height="569" alt="f383ba0178a049a298e74ffc69eb5e76" src="https://github.com/user-attachments/assets/5d77a832-7d80-4604-a67a-24b3e4bd1760" />
-
-
-* Modifier l'adresse IP de votre interface LAN et activer le DHCP en sélectionnant à nouveau l'option **2** puis l'interface **LAN**. Entrer votre range DHCP et n'activer pas de gateway sur cette interface, ce sera l'interface par WAN par défaut.
-
-<img width="887" height="574" alt="7b0b21351fa54259988d655c962123ef" src="https://github.com/user-attachments/assets/7c9b366c-6b8a-45e2-a937-6dbac96a3370" />
 
 
 
