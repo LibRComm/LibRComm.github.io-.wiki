@@ -51,6 +51,12 @@ Démarrer votre vm. laisser le processus d'installation se faire puis Puis, arri
 
 L'assistant d'installation s'affiche désormais à l'écran. Sélectionner la disposition du clavier **French (accent keys)** en appuyant sur Entrée ou barre d'espace deux fois.
 
+<img width="940" height="499" alt="d9a041cae0014ccdb7e8c0b411c7afb6" src="https://github.com/user-attachments/assets/45b9aea4-f434-4de5-95ba-5d382c351ffa" />
+
+Se positionner sur **Continue with fr.acc.kdb keymap** puis appuyer sur **Entrée** (si nécessaire).
+
+<img width="940" height="510" alt="525fcb6e95c24c33a8b30bb7d908749b" src="https://github.com/user-attachments/assets/d2ec022a-efec-4337-9d0b-0232d4185aba" />
+
 
 
 
