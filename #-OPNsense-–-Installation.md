@@ -189,3 +189,4 @@ Cliquer sur **Apply** pour appliquer la configuration.
 
 <img width="1107" height="311" alt="9d793a3651f54731bdb649c04e64b21d" src="https://github.com/user-attachments/assets/c6cc6457-6bb6-4ba5-8f6a-fdd454e75bf5" />
 
+Vous pouvez à présent créer une autre vm en utilisant le **vmbr1**, de cette façon pour pourrait accéder à l'interface web de votre pare-feu via le LAN.
