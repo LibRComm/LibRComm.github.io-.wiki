@@ -119,3 +119,8 @@ Dans mon cas, la vtnet 0 correspond bien à mon vmbr0, je peux donc entrer direc
 Puis vtnet1 comme interface LAN.
 
 <img width="1030" height="368" alt="a43ea1f55ff8410681641857d99be5ba" src="https://github.com/user-attachments/assets/dfffb78c-96f3-4ad9-b40e-6fbd6b16d845" />
+
+Appliquer les changements.
+
+<img width="957" height="247" alt="7b8939e3ebd94ac8b4d41abd697cf34e" src="https://github.com/user-attachments/assets/85d47890-c283-4bd3-8d8f-55939cfa05f3" />
+
