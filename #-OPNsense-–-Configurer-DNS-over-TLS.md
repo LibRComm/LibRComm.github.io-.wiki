@@ -4,7 +4,7 @@ Pour améliorer la confidentialité et l’intégrité de ces requêtes, nous po
 
 ## Activer DNS over TLS:
 
-* Aller dans l'onglet **Services**, **Unbound**, sélectionner **DNS sur TLS** puis cliquer sur **"+"**.
+Aller dans l'onglet **Services**, **Unbound**, sélectionner **DNS sur TLS** puis cliquer sur **"+"**.
 
 <img width="991" height="522" alt="84731d0fd91a44689b2c1dadd6d0c232" src="https://github.com/user-attachments/assets/551eaa7a-4148-43bf-bf6a-dd4ded620e99" />
 
@@ -28,5 +28,7 @@ Exemple de résolveurs publics:
 
 <img width="933" height="618" alt="dceec96354094b908160ac76beb2f01f" src="https://github.com/user-attachments/assets/bee06aa5-69e8-46d6-a153-92695b781e30" />
 
+
+## Configurer le DNS pour le LAN:
 
 
