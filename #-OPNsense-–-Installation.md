@@ -124,3 +124,17 @@ Appliquer les changements.
 
 <img width="926" height="248" alt="e341b17ef2ab4783a9c5bf223da5cdc7" src="https://github.com/user-attachments/assets/b7a3e605-0fa1-4a06-ada2-c24af206d024" />
 
+
+
+***
+
+
+## Accéder à l'interface Web d'administration:
+
+Par défaut et pour des raisons de sécurité, l'interface d'administration d'OPNsense est accessible uniquement depuis l'interface LAN. Cependant, ne pouvant administrer le pare-feu depuis cette interface pour le moment, j'y accéderai temporairement via l'interface Wan en désactivant le firewall. 
+
+Depuis la vm ONPsense, entrer l'option **8** puis la commande : _**pfctl -d**_.
+
+<img width="926" height="345" alt="b4ac2982-f137-4316-a700-869c7bc0a47b" src="https://github.com/user-attachments/assets/2353363c-a387-4de4-9f41-0c31380708be" />
+
+
