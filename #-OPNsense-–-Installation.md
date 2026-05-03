@@ -178,4 +178,14 @@ Je ne coche pas l'option IPsec, je vais configurer Wireguard par la suite.
 
 <img width="1041" height="541" alt="50e4e8d51c9b488c880edd3a11c2a249" src="https://github.com/user-attachments/assets/a4e2a9d9-680d-41a7-b660-58c8903ef4a5" />
 
+Enfin, il est proposé de changer le mot de passe root, ce qui a déjà été fait. Cliquer sur **Next**.
+
+<img width="856" height="331" alt="83d3e046f09647ba894d61bb5d8fc4f8" src="https://github.com/user-attachments/assets/9e4e8e63-35f6-42e0-8f8b-36d75ab4ab1f" />
+
+Cliquer sur **Apply** pour appliquer la configuration.
+
+<img width="928" height="245" alt="7d272f39c596413989b623b44f285d59" src="https://github.com/user-attachments/assets/78ed74fd-7e7e-47f0-91bc-0458ba2f4334" />
+
+
+<img width="1107" height="311" alt="9d793a3651f54731bdb649c04e64b21d" src="https://github.com/user-attachments/assets/c6cc6457-6bb6-4ba5-8f6a-fdd454e75bf5" />
 
