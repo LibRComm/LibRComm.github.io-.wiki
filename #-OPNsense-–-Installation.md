@@ -87,7 +87,7 @@ Sélectionner enfin **Complete Install** puis valider en cliquant sur **OK**.
 
 <img width="711" height="302" alt="4e96000f922c4a4baa564f1417e42784" src="https://github.com/user-attachments/assets/b2281f17-0c7b-4bec-aa53-0a4467e1ca3a" />
 
-Retirer le média d'installation puis sélectionner Reboot now.
+Retirer le média d'installation dans les paramètres Hardware de votre vm puis sélectionner **Reboot now**.
 
 <img width="581" height="325" alt="94bff017616b4e77b7f8051d73f458d1" src="https://github.com/user-attachments/assets/218dbca4-4fca-4cf3-9000-63b0e1993076" />
 
