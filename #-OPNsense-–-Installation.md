@@ -161,10 +161,15 @@ Cliquer sur **Next**.
 
 <img width="1584" height="261" alt="03bf36f5d1524638a42d5487c9958cef" src="https://github.com/user-attachments/assets/e4d3133b-6252-4b45-8fa1-4449de557c0b" />
 
-Entrer les différentes informations demandées (exemple ci-dessous) et conserver les options Override DNS et Enable Resolver active afin que le pare-feu soit le résolveur DNS pour les vms du lAN. 
+Entrer les différentes informations demandées (exemple ci-dessous) et conserver les options **Override DNS** et **Enable Resolver** actives afin que le pare-feu soit le résolveur DNS pour les vms du LAN puis cliquer sur **Next**.
 
 <img width="1014" height="672" alt="9cd423c35dac465f8b1298d02baf3deb" src="https://github.com/user-attachments/assets/08564fb9-882d-48a3-8213-e90bff1e75e5" />
 
+L'interface WAN ayant déjà été configuré, il n'y a qu'à ajouter la passerelle (celle de votre routeur) et décocher l'option **Block RFC1918 Private Network** pour que nos vms puissent accéder à Internet.
 
+<img width="820" height="622" alt="4c409e5d85a740c59d3ebcab05eb1800" src="https://github.com/user-attachments/assets/690d72e6-f5e1-4bd0-b0b0-30157f97cb9d" />
 
+Nous arrivons ensuite à la configuration du LAN qui a déjà été faite également, cliquer sur **Next**.
+
+<img width="884" height="333" alt="5a1e1509f333467689eb5d1f2b27b0e2" src="https://github.com/user-attachments/assets/f986a0ff-2f15-4e2f-b226-97291e39a304" />
 
