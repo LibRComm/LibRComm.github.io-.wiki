@@ -138,3 +138,8 @@ Depuis la vm ONPsense, entrer l'option **8** puis la commande : _**pfctl -d**_.
 <img width="926" height="345" alt="b4ac2982-f137-4316-a700-869c7bc0a47b" src="https://github.com/user-attachments/assets/2353363c-a387-4de4-9f41-0c31380708be" />
 
 
+Définir une adresse IP pour notre interface WAN:
+
+Pour le moment notre interface WAN n'a pas d'adresse IP. Pour en definir une, il faut sélectionner l'option **2** _**Set interface IP address**_ et suivre les étapes comme ci-dessous. Vous pouvez configurer votre interface en DHCP ou la fixer (ce qui est recommandé).
+
+
