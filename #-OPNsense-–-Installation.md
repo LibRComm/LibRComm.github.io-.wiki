@@ -150,6 +150,21 @@ Depuis la vm ONPsense, entrer l'option **8** puis la commande : _**pfctl -d**_.
 
 
 
+* Connectez-vous avec le compte **root** et le mot de passe créé précédemment.
+
+<img width="398" height="305" alt="239f0470d3814e91938910cdb323fddc" src="https://github.com/user-attachments/assets/b531e15e-e45a-4fdc-932c-be7ad6fb78a1" />
+
+
+* Suivre les étapes de l'assistant d'installation:
+
+Cliquer sur **Next**.
+
+<img width="1584" height="261" alt="03bf36f5d1524638a42d5487c9958cef" src="https://github.com/user-attachments/assets/e4d3133b-6252-4b45-8fa1-4449de557c0b" />
+
+Entrer les différentes informations demandées (exemple ci-dessous) et conserver les options Override DNS et Enable Resolver active afin que le pare-feu soit le résolveur DNS pour les vms du lAN. 
+
+<img width="1014" height="672" alt="9cd423c35dac465f8b1298d02baf3deb" src="https://github.com/user-attachments/assets/08564fb9-882d-48a3-8213-e90bff1e75e5" />
+
 
 
 
