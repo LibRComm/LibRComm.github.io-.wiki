@@ -75,4 +75,9 @@ Déplacez vous avec les flèches de votre clavier pour sélectionner YES puis ap
 
 <img width="707" height="226" alt="1622ae9fba2a4701b4e9705f89beb1a2" src="https://github.com/user-attachments/assets/2b839e13-ecfa-4fc1-9279-0b0f64bb4b6d" />
 
+OPNsense s'installe.
+
+<img width="886" height="250" alt="04a0b5b6f68245328573b9e44318a4b4" src="https://github.com/user-attachments/assets/0d2fcf5a-d223-47ea-bb74-87986d184ab6" />
+
+
 
