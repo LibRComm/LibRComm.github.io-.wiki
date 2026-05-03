@@ -173,3 +173,9 @@ Nous arrivons ensuite à la configuration du LAN qui a déjà été faite égale
 
 <img width="884" height="333" alt="5a1e1509f333467689eb5d1f2b27b0e2" src="https://github.com/user-attachments/assets/f986a0ff-2f15-4e2f-b226-97291e39a304" />
 
+Pour la configuration suivante, je décoche l'option Multiwan car je ne suis pas concernée et je laisse l'option **Automatic DHCP/DNS registration** afin que pour que Unbound (résolveur DNS d'OPNsense) délègue le DNS local à Dnsmasq. Ainsi, les machines du réseau sont résolues automatiquement via le DHCP, sans configuration manuelle.
+Je ne coche pas l'option IPsec, je vais configurer Wireguard par la suite.
+
+<img width="1041" height="541" alt="50e4e8d51c9b488c880edd3a11c2a249" src="https://github.com/user-attachments/assets/a4e2a9d9-680d-41a7-b660-58c8903ef4a5" />
+
+
