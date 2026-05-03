@@ -131,15 +131,18 @@ Appliquer les changements.
 
 ## Accéder à l'interface Web d'administration:
 
-Par défaut et pour des raisons de sécurité, l'interface d'administration d'OPNsense est accessible uniquement depuis l'interface LAN. Cependant, ne pouvant administrer le pare-feu depuis cette interface pour le moment, j'y accéderai temporairement via l'interface Wan en désactivant le firewall. 
+* Par défaut et pour des raisons de sécurité, l'interface d'administration d'OPNsense est accessible uniquement depuis l'interface LAN. Cependant, ne pouvant administrer le pare-feu depuis cette interface pour le moment, j'y accéderai temporairement via l'interface Wan en désactivant le firewall. 
 
 Depuis la vm ONPsense, entrer l'option **8** puis la commande : _**pfctl -d**_.
 
 <img width="926" height="345" alt="b4ac2982-f137-4316-a700-869c7bc0a47b" src="https://github.com/user-attachments/assets/2353363c-a387-4de4-9f41-0c31380708be" />
 
 
-Définir une adresse IP pour notre interface WAN:
+* Définir une adresse IP pour notre interface WAN:
 
 Pour le moment notre interface WAN n'a pas d'adresse IP. Pour en definir une, il faut sélectionner l'option **2** _**Set interface IP address**_ et suivre les étapes comme ci-dessous. Vous pouvez configurer votre interface en DHCP ou la fixer (ce qui est recommandé).
+
+<img width="897" height="569" alt="f383ba0178a049a298e74ffc69eb5e76" src="https://github.com/user-attachments/assets/5d77a832-7d80-4604-a67a-24b3e4bd1760" />
+
 
 
