@@ -67,4 +67,12 @@ Si vous n'avez qu'un disque donc pas de redondance, laisser à nouveau le choix 
 <img width="669" height="329" alt="65cfddd450254b48800492412cc586ec" src="https://github.com/user-attachments/assets/1d42d60a-616b-42f1-8de4-0fe20dea9a77" />
 
 
+Sélectionner votre disque en appuyant sur la barre d'espace puis sur Entrée.
+
+<img width="769" height="203" alt="6b887745ce5b4138bf9d492698e8cc49" src="https://github.com/user-attachments/assets/a0bc1fa7-5bb3-486c-8b23-b1081b9bfa6b" />
+
+Déplacez vous avec les flèches de votre clavier pour sélectionner YES puis appuyer sur Entrée.
+
+<img width="707" height="226" alt="1622ae9fba2a4701b4e9705f89beb1a2" src="https://github.com/user-attachments/assets/2b839e13-ecfa-4fc1-9279-0b0f64bb4b6d" />
+
 
