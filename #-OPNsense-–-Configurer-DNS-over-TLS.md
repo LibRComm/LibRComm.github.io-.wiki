@@ -1,1 +1,20 @@
-A Faire
+Actuellement, les requêtes DNS sont envoyées en clair sur le réseau. Cela signifie qu’un tiers, comme notre FAI ou un attaquant présent sur le réseau, peut potentiellement observer ces échanges et connaître les domaines consultés.
+
+Pour améliorer la confidentialité et l’intégrité de ces requêtes, nous pouvons utiliser le protocole DNS over TLS (DoT), qui permet de chiffrer les communications DNS entre le client et le résolveur.
+
+Pour ce faire:
+* Aller dans l'onglet **Services**, **Unbound**, sélectionner **DNS sur TLS** puis cliquer sur **"+"**.
+
+<img width="991" height="522" alt="84731d0fd91a44689b2c1dadd6d0c232" src="https://github.com/user-attachments/assets/551eaa7a-4148-43bf-bf6a-dd4ded620e99" />
+
+* Vous pouvez laisser le champ Domaine vide, de cette façon toutes les requêtes seront redirigées vers le serveur désigné, ici Quad9.
+* Entrer l'IP du serveur DNS.
+* Définissez le port. Pour DoT, il faut utiliser le port 853.
+* Entrer le Common Name du serveur DNS dans le champ **Vérifier le CN**, ça permettra la vérification du certificat TLS.
+* Ajouter une description.
+* Cliquer sur Sauvegarder.
+* Appliquer les changements.
+
+<img width="709" height="407" alt="72170e471104499fb337d9a8dcb44291" src="https://github.com/user-attachments/assets/c31c09ab-2ffe-4687-959a-73286c477a5f" />
+<img width="701" height="402" alt="2fadab001d954a59a9a4eb20f21c6795" src="https://github.com/user-attachments/assets/7b1f936a-98d5-4a1d-afdf-c5bbc570ea88" />
+<img width="811" height="348" alt="813e9396e6074de78722b2bf4b467947" src="https://github.com/user-attachments/assets/5f66b447-a03c-48a2-90b6-e21e025fccf5" />
