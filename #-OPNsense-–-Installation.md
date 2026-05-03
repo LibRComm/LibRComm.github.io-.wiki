@@ -122,5 +122,5 @@ Puis vtnet1 comme interface LAN.
 
 Appliquer les changements.
 
-<img width="957" height="247" alt="7b8939e3ebd94ac8b4d41abd697cf34e" src="https://github.com/user-attachments/assets/85d47890-c283-4bd3-8d8f-55939cfa05f3" />
+<img width="926" height="248" alt="e341b17ef2ab4783a9c5bf223da5cdc7" src="https://github.com/user-attachments/assets/b7a3e605-0fa1-4a06-ada2-c24af206d024" />
 
