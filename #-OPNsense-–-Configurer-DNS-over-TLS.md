@@ -23,5 +23,9 @@ Dupliquer la règle puis modifier la afin d'y ajouter l'adresse IPv6 du serveur 
 
 <img width="812" height="203" alt="fe0ae5a58bbb40b5ad111a64942464c9" src="https://github.com/user-attachments/assets/bae2e202-13cf-430e-a5bf-333de3482e06" />
 
+Exemple de résolveurs publics:
+
+<img width="933" height="618" alt="dceec96354094b908160ac76beb2f01f" src="https://github.com/user-attachments/assets/bee06aa5-69e8-46d6-a153-92695b781e30" />
+
 
 
