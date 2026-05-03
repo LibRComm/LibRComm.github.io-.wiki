@@ -14,8 +14,37 @@ Exemple: _**sha256sum OPNsense-26.1.6-dvd-amd64.iso.bz2**_
 <img width="902" height="633" alt="9e23175f5972437f85a1bec2ceff3305" src="https://github.com/user-attachments/assets/bb27e559-ca74-4a0d-8b1c-a3a15491a1c9" />
 
 
+* Créer un nouveau Linux Bridge dans Proxmox:
+
+Cliquez sur **Network** puis sur **Create**, sélectionner **Linux Bridge** pour créer votre interface.
+
+<img width="946" height="219" alt="c76d48b011a24e619ab5740a7aac322f" src="https://github.com/user-attachments/assets/b1e3d5ef-4dfe-407d-a55d-3fde3a6f967f" />
+
+Donner un nom à votre interface et ajouter un commentaire si vous le souhaitez puis cliquer sur **Create**.
+
+<img width="597" height="249" alt="8ac6f57a97174126a7e5ec2129ae050c" src="https://github.com/user-attachments/assets/e3c6d1f7-bff9-4746-8f12-56c33c1ac513" />
+
+
+Appliquer les changements:
+
+<img width="630" height="189" alt="1ea81cdf7d1643fd8f0822215c2781cc" src="https://github.com/user-attachments/assets/dd09d089-4c4b-439a-9bcb-1e314f981855" />
+
+
+Ajouter cette nouvelle interface à votre VM OPNsense:
+
+Sélectionner votre machine virtuelle OPNense, cliquez sur **Hardware**, sur **Add**, sélectionner **Network Device** puis renseigner la nouvelle interface bridge (vmbr1).
+
+<img width="486" height="114" alt="e26ce94247244022bedef3a830d1aea9" src="https://github.com/user-attachments/assets/ce5099fa-6b03-4d94-ab45-e4c10e84cdae" />
+
+<img width="596" height="179" alt="d1ff4cc5799e4a04a82c0328a23dbc45" src="https://github.com/user-attachments/assets/3d992318-3d6b-4f21-a1dd-93458b8b8053" />
+
+
 
 ***
 
 
+
 ## Installation d'OPNsense:
+
+
+
