@@ -73,4 +73,27 @@ Créer ensuite une nouvelle règle pour bloquer le DNS port 53 vers toutes les d
 <img width="809" height="42" alt="6b67bc30cd0d4eec884be34deb9bcca4" src="https://github.com/user-attachments/assets/c02457e2-89c8-4038-b6dd-c7faa3ad4f57" />
 
 
+## Vérifier la configuration DoT:
 
+1. Vous pouvez vérifier votre configuration via les logs Unbound:
+
+* Accéder à **Services**, **Unbound DNS**, **Avancé**.
+* Descendre jusqu'au volet Paramètres de journalisation.
+* Activer l'option Log Queries.
+* Sélectionner le Niveau 2 pour l'option Log Level Verbosity.
+* Appliquer les changements.
+
+<img width="713" height="449" alt="9c1dba8225d9462ead161b4dff5fd6db" src="https://github.com/user-attachments/assets/507f6606-c19c-4157-81e7-391dc0453db9" />
+<img width="647" height="143" alt="e9c29e1f8ece47f69bc481d8e239f895" src="https://github.com/user-attachments/assets/8d4b42f6-2072-4147-8d7a-85966a7f6521" />
+
+* Toujours dans **Services**, **Unbound DNS**, sélectionner **Fichier journal**. Vous pouvez entrer 853 dans la zone de recherche. Vous devriez voir les réponses du résolveur DoT port 853.
+
+<img width="769" height="518" alt="b27cfa7f06514695b495a5694d822028" src="https://github.com/user-attachments/assets/39ae52b3-33a8-4224-ba61-da8b2c2b8942" />
+
+
+2. Vous avez également la possibilité de vous connecter à la page de test DoT de Cloudfare:
+
+* Accéder au portail Cloudflare: (https://1.1.1.1/help)
+* Vérifier que Using DNS over TLS = YES.
+
+<img width="450" height="271" alt="c9c734c4aa8843b6918685fc4f88e0a0" src="https://github.com/user-attachments/assets/49d07458-599d-4282-9c0a-79bde2ab24f9" />
