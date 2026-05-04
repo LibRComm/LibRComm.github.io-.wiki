@@ -46,11 +46,12 @@ Pour forcer les clients du LAN à utiliser les serveurs DoT définis précédemm
 
 3. Sauvegarder.
 
-4. Accéder ensuite à **Services**, **DNS et DHCP Dnsmasq**, **Général** afin de désactiver Dnsmasq. Mettez également la **valeur zéro** en port d'écoute pour désactiver totalement la fonction DNS. Cela permettra d'éviter tout conflit avec Unbound sur le port 53 et permettre le bon fonctionnement du DNS-over-TLS, qui repose sur Unbound comme resolver principal. 
+4. Accéder ensuite à **Services**, **DNS et DHCP Dnsmasq**, **Général** afin de désactiver la fonction DNS de Dnsmasq. Mettez la **valeur zéro** en port d'écoute. Cela permettra d'éviter tout conflit avec Unbound sur le port 53 et permettre le bon fonctionnement du DNS-over-TLS, qui repose sur Unbound comme resolver principal. 
 
 Appliquer les changements.
 
-<img width="762" height="429" alt="00c61c8a4cf14173819e01e3a1516e9f" src="https://github.com/user-attachments/assets/21f1ec86-1ed1-4494-9db7-00fd85c6fdd3" />
+<img width="813" height="520" alt="e921fb4050a54218b46ac8cf1406ee24" src="https://github.com/user-attachments/assets/a8bbc9c8-16c0-4192-a0e7-17dec9a750f2" />
+
 
 5. Pour garantir un environnement sécurisé, la documentation d'OPNsense préconise de créer une règle de redirection de port vers 127.0.0.1:53 (le service local Unbound) pour forcer les requêtes via TLS et de créer une règle de pare-feu afin de bloquer tous les flux sortants DNS sur le port 53 lors de l'utilisation du DNS sur TLS.
 
