@@ -7,3 +7,5 @@
 [OPNsense Importer le certificat TLS dans son navigateur](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Importer-le-certificat-TLS-dans-son-navigateur)
 
 [OPNsense Configurer DNS over TLS](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Configurer-DNS-over-TLS)
+
+[Installer et Configurer Crowdsec](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Installer-et-configurer-Crowdsec)
