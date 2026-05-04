@@ -43,7 +43,24 @@ Pour forcer les clients du LAN à utiliser les serveurs DoT définis précédemm
 
 3. Sauvegarder.
 
-4. Accéder ensuite à 
+4. Accéder ensuite à **Services**, **DNS et DHCP Dnsmasq**, **Général** afin de désactiver Dnsmasq. Mettez également la **valeur zéro** en port d'écoute pour désactiver totalement la fonction DNS. Cela permettra d'éviter tout conflit avec Unbound sur le port 53 et permettre le bon fonctionnement du DNS-over-TLS, qui repose sur Unbound comme resolver principal. 
 
+Appliquer les changements.
+
+<img width="762" height="429" alt="00c61c8a4cf14173819e01e3a1516e9f" src="https://github.com/user-attachments/assets/21f1ec86-1ed1-4494-9db7-00fd85c6fdd3" />
+
+5. Pour garantir un environnement sécurisé, la documentation d'OPNsense préconise de créer une règle de redirection de port vers 127.0.0.1:53 (le service local Unbound) pour forcer les requêtes via TLS et de créer une règle de pare-feu afin de bloquer tous les flux sortants DNS sur le port 53 lors de l'utilisation du DNS sur TLS.
+
+
+Aller dans l'onglet **Pare-feu**, **NAT**, **Destination NAT** puis cliquer sur **"+"** pour créer une nouvelle règle de redirection de port.
+
+<img width="992" height="315" alt="486faef5bb604987a03fb7364c4283ab" src="https://github.com/user-attachments/assets/aaf403e9-9ff8-464b-9d4f-528aced3976b" />
+
+Rediriger le trafic de LAN Network port 53 vers l'interface LAN port 53. Le chiffrement DNS-over-TLS (port 853) sera ensuite effectué par Unbound.
+
+<img width="705" height="324" alt="a74ad3f9fc8747d7b7a9d22662197fe4" src="https://github.com/user-attachments/assets/a3e62ec8-1abd-4956-a835-75ca3267861b" />
+<img width="708" height="292" alt="72578f110cf14f19ba3d45fe279f41fa" src="https://github.com/user-attachments/assets/de5509e0-aa34-4a6a-ab1b-fb27f08fbcb7" />
+<img width="707" height="285" alt="31cc1798ceb9407d807f13a6d990a1fb" src="https://github.com/user-attachments/assets/86768282-8097-4d9e-bad2-f8aeefb0e38d" />
+<img width="707" height="365" alt="42b980640a2047efb2dc28896f08b9c4" src="https://github.com/user-attachments/assets/c7b44f46-ad0f-4733-8bcd-7a910fec94ee" />
 
 
