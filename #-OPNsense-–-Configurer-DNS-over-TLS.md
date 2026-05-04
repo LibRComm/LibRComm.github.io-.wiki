@@ -41,6 +41,9 @@ Pour forcer les clients du LAN à utiliser les serveurs DoT définis précédemm
  
 <img width="807" height="97" alt="a21de7a614c04b1daaaa1f25bdd376ea" src="https://github.com/user-attachments/assets/4a4377a9-c313-4d59-bebd-d70acc244250" />
 
+3. Sauvegarder.
+
+4. Accéder ensuite à 
 
 
 
