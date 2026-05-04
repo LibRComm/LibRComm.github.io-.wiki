@@ -31,4 +31,16 @@ Exemple de résolveurs publics:
 
 ## Configurer le DNS pour le LAN:
 
+Pour forcer les clients du LAN à utiliser les serveurs DoT définis précédemment, vous devez configurer configurer les services DNS et DHCP sur OPNsense:
+
+1. Accéder à Système, Paramètres, Général et dans la partie Serveurs DNS, assurez-vous que tous les champs DNS soient vides. Cela est fait pour garantir que le trafic DNS soit redirigé vers le pare-feu.
+
+<img width="988" height="397" alt="edfcce111a8e44a9bea5e28bdb8a6928" src="https://github.com/user-attachments/assets/282f0e3e-99e7-4b86-8e8d-e63bd9e3765c" />
+
+2. Décocher ****Autoriser la liste des serveurs DNS à être remplacée par DHCP/PPP sur WAN****. Il est nécessaire de désactiver pour empêcher l’utilisation des DNS du FAI et forcer l’utilisation de serveurs DNS-over-TLS (DoT).
+ 
+<img width="807" height="97" alt="a21de7a614c04b1daaaa1f25bdd376ea" src="https://github.com/user-attachments/assets/4a4377a9-c313-4d59-bebd-d70acc244250" />
+
+
+
 
