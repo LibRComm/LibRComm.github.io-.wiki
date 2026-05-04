@@ -64,3 +64,13 @@ Rediriger le trafic de LAN Network port 53 vers l'interface LAN port 53. Le chif
 <img width="707" height="365" alt="42b980640a2047efb2dc28896f08b9c4" src="https://github.com/user-attachments/assets/c7b44f46-ad0f-4733-8bcd-7a910fec94ee" />
 
 
+Toujours dans l'onglet **Pare-feu** mais cette fois dans la partie **Règles**, **LAN**, modifier la règle créée précédemment qui autorise le DNS depuis le LAN vers toutes les destinations, mettez LAN Adresse en destination afin de n'autoriser que le résolveur Unbound. 
+
+<img width="987" height="313" alt="8662317bf7da4a3cb6225dbe0dde7e89" src="https://github.com/user-attachments/assets/7c00d42e-9cc6-47ea-805c-f6784ea319cb" />
+
+Créer ensuite une nouvelle règle pour bloquer le DNS port 53 vers toutes les destinations. Il est important de placer cette règle après la règle que l'on vient de modifier (autorisant le LAN Network vers Unbound port 53).
+
+<img width="809" height="42" alt="6b67bc30cd0d4eec884be34deb9bcca4" src="https://github.com/user-attachments/assets/c02457e2-89c8-4038-b6dd-c7faa3ad4f57" />
+
+
+
