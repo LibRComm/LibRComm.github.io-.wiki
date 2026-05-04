@@ -8,4 +8,6 @@
 
 [OPNsense Configurer DNS over TLS](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Configurer-DNS-over-TLS)
 
+[OPNsense Installer et configurer Wireguard](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Installer-et-Configurer-un-vpn-Client%E2%80%90to%E2%80%90site-avec-Wireguard)
+
 [Installer et Configurer Crowdsec](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-OPNsense-%E2%80%93-Installer-et-configurer-Crowdsec)
