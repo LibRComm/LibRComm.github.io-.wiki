@@ -2,6 +2,8 @@ Actuellement, les requêtes DNS sont envoyées en clair sur le réseau. Cela sig
 
 Pour améliorer la confidentialité et l’intégrité de ces requêtes, nous pouvons utiliser le protocole DNS over TLS (DoT), qui permet de chiffrer les communications DNS entre le client et le résolveur.
 
+***
+
 ## Activer DNS over TLS:
 
 Aller dans l'onglet **Services**, **Unbound**, sélectionner **DNS sur TLS** puis cliquer sur **"+"**.
@@ -28,6 +30,7 @@ Exemple de résolveurs publics:
 
 <img width="933" height="618" alt="dceec96354094b908160ac76beb2f01f" src="https://github.com/user-attachments/assets/bee06aa5-69e8-46d6-a153-92695b781e30" />
 
+***
 
 ## Configurer le DNS pour le LAN:
 
@@ -72,6 +75,7 @@ Créer ensuite une nouvelle règle pour bloquer le DNS port 53 vers toutes les d
 
 <img width="809" height="42" alt="6b67bc30cd0d4eec884be34deb9bcca4" src="https://github.com/user-attachments/assets/c02457e2-89c8-4038-b6dd-c7faa3ad4f57" />
 
+***
 
 ## Vérifier la configuration DoT:
 
@@ -97,3 +101,4 @@ Créer ensuite une nouvelle règle pour bloquer le DNS port 53 vers toutes les d
 * Vérifier que Using DNS over TLS = YES.
 
 <img width="450" height="271" alt="c9c734c4aa8843b6918685fc4f88e0a0" src="https://github.com/user-attachments/assets/49d07458-599d-4282-9c0a-79bde2ab24f9" />
+
