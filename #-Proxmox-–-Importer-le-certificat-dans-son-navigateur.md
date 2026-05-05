@@ -17,7 +17,6 @@ Le certificat TLS Proxmox se trouve sur n'importe quel PVE sous **/etc/pve/pve-r
 
 * L'assistant d'importation de certification démarre. Cliquer sur **Suivant** une première fois puis sur **Parcourir** à la page suivante afin de sélectionner votre fichier. **Sélectionner le dossier** dans lequel vous avez téléchargé le certificat précédemment, choisir **Tous les fichiers** pour visualiser votre certificat, **sélectionner le** puis cliquer sur **Ouvrir** et enfin sur **Suivant**.
 
-Comme il s’agit d’un certificat auto-signé, Windows affiche un avertissement de sécurité signalant l’ajout d’une autorité non reconnue. L’origine étant fiable puisque le certificat a été téléchargé directement depuis Proxmox, cliquer sur **Oui** pour poursuivre son installation.
 
 <img width="1187" height="567" alt="4cc44dd613244ed994c9894747ba148f" src="https://github.com/user-attachments/assets/613e3481-60cd-43d7-91e3-9d0c301330cc" />
 
