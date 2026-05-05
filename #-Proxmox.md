@@ -8,6 +8,6 @@
 
 [Proxmox Importer le certificat TLS dans son navigateur](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Importer-le-certificat-dans-son-navigateur)
 
-[Proxmox Segmentation réseau avec OPNsense](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Segmentation-r%C3%A9seau)
+[Proxmox Segmentation réseau avec OPNsense](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Segmentation-r%C3%A9seau-avec-OPNsense)
 
 [Proxmox Créer un template](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Proxmox-%E2%80%93-Cr%C3%A9er-un-template)
