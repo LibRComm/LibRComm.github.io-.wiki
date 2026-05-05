@@ -1,22 +1,47 @@
-Crowdsec Security Engine est une solution légère et open-source de cybersécurité qui repose sur une approche collaborative pour détecter et contrer les menaces en temps réel. Elle empêche les acteurs malveillants d'accéder à vos systèmes à différents niveaux, en utilisant l'analyse des journaux et des requêtes HTTP avec des modèles de menaces appelés scénarios.
+CrowdSec est une solution open-source de cybersécurité légère qui adopte une approche collaborative pour détecter et contrer les menaces en temps réel.
+Son rôle principal est d’analyser des événements (principalement des logs) afin d’identifier des comportements malveillants, puis de déléguer les actions de blocage à des composants dédiés.
 
 
 # Comprendre Crowdsec:
 
 ## Détection des menaces:
 
-L'objectif principal de Crowdsec est de protéger vos systèmes contre les acteurs malveillants en surveillant plusieurs sources d'informations, principalement les logs et les requêtes HTTP.
-* **Analyse des journaux effectuée par le log processor**: Crowdsec analyse des logs générés par vos systèmes (serveurs web, os, pare-feu...). 
-Le composant **Parser** est utilisé pour traiter et structurer les logs des systèmes ou applications.
+CrowdSec repose avant tout sur l’analyse de données issues de vos systèmes.
 
-* **Requêtes HTTP**: elles sont effectuées par la fonctionnalité Appsec qui fait partie du Log Processor.
+### Analyse des logs:
+
+Le cœur de CrowdSec est le **log processor**, qui analyse les journaux générés par vos services (serveurs web, système, pare-feu, etc.).
+
+Le traitement suit plusieurs étapes :
+
+1. Collecte des logs
+1. Parsers : ils transforment les logs bruts en données structurées
+1. Scénarios : ils analysent ces données pour détecter des comportements suspects
+
+### Analyse des requêtes HTTP:
+
+Les requêtes HTTP peuvent être analysées de deux façons :
+
+* Indirectement via les logs (ex : logs Nginx ou Apache)
+* Directement via AppSec, le module WAF (Web Application Firewall) de CrowdSec
+
+AppSec est un composant complémentaire, distinct du log processor, qui permet une analyse en temps réel des requêtes HTTP et le blocage immédiat de certaines attaques.
 
 
-## Modèles de menaces, les scénarios:
+## les scénarios (détection comportementale):
 
-Les modèles de menaces dans Crowdsec sont des scénarios qui définissent des règles pour identifier des comportements malveillants. Ces scénarios sont écrits en YAML et contiennent des règles qui appliquent des analyses basées sur des comportements ou des motifs spécifiques d'attaques. Ces scénarios sont utilisés pour détecter des événements anormaux dans les logs et les requêtes.
+Les scénarios sont au cœur de la détection dans CrowdSec.
 
-Par défaut, Crowdsec inclut une large collection de scénarios pré-définis, comme des attaques par force brute, des scans de vulnérabilités ou des tentatives d'injection SQL... Ces scénarios sont continuellemet mis à jour par la communauté.
+Ce sont des règles définies en YAML qui permettent d’identifier des comportements malveillants à partir des événements analysés.
+
+Contrairement à une approche basée uniquement sur des signatures, CrowdSec privilégie une analyse comportementale.
+Par exemple :
+
+* Multiples tentatives de connexion → brute force
+* Scan de nombreuses URLs → reconnaissance
+* Requêtes suspectes → tentative d’injection
+
+Lorsqu’un scénario est déclenché, CrowdSec génère une alerte, qui peut ensuite mener à une décision (ex : bannissement d’une IP).
 
 
 ## Approche modulaire et détection basée sur le comportement:
@@ -27,20 +52,22 @@ Crowdsec adopte une approche modulaire, ce qui signifie que l’utilisateur peut
 
    * Le log processor: c'est le moteur de détection et d'analyse des comportements malveillants basé sur les logs. Il applique les scénarios.
    * Bouncer: il s'agit du composant qui effectue des actions concrètes pour bloquer les menaces détectées (action de remédiation). Un bouncer peut-être intégré à un pare-feu, un reverse proxy ou une plateforme cloud. Il peut par exemple bloquer une IP malveillante...
-   * L'API locale: elle agit comme un intermédiaire entre le Log Processor, les composants de remédiation et l'API centrale (CAPI) pour partager des alertes et recevoir des liste de blocage.
+   * L'API locale: elle agit comme un intermédiaire entre le Log Processor, les bouncers et l'API centrale (CAPI). Elle stocke les alertes et décisions localement et permet aux bouncers de les consulter.
    * L'API Centrale: elle sert de passerelle aux participants du réseau pour se connecter et communiquer avec le réseau de Crowdsec. Elle reçoit les signaux d'attaque de tous les moteurs de sécurité participants, puis redistribue les décisions de la communauté.
-   * La console Crowdsec: c'est l'interface web qui permet de gérer les alertes, les décisions, de visualiser et utiliser les blockliste ainsi que de gérer ses clés API.
+   * La console Crowdsec: c'est l'interface web qui permet de gérer les alertes, les décisions, de visualiser et utiliser les blocklists ainsi que de gérer ses clés API.
 
 
-### Détection basée sur le comportement:
+### Une approche collaborative:
 
-Crowdsec analyse le comportement des utilisateurs et des systèmes plutôt que de se baser uniquement sur des signatures connues. 
-
-Par exemple, si un comportement anormal (tentatives de connexion multiples, requêtes inhabituelles..) est détecté par des scénarios, le moteur Crowdsec déclenche une alerte ou une action de remédiation.
+Chaque instance Crowdsec contribue à un système de défense global en partageant des informations anonymisées sur les attaques détectées.
+En retour, elle bénéficie d’une base de données enrichie d’attaquants connus.
 
 Pour plus d'informations, se référer à la documentation officielle: https://doc.crowdsec.net/docs/next/concepts.
 
 <img width="985" height="497" alt="1a06563451da411c91c7bc3f1eed944d" src="https://github.com/user-attachments/assets/43632dfc-fd81-4dbd-ae04-451e61568d22" />
+
+
+***
 
 
 # Installer et configurer Crowdsec sur OPNsense:
