@@ -1,1 +1,3 @@
-A Faire
+Dans ce homelab, le choix est fait d’utiliser des Linux bridges (vmbr) dans Proxmox VE plutôt que des VLAN afin de privilégier une architecture simple, lisible et facile à maintenir. Avec un nombre limité de réseaux (un LAN administratif et un LAN pour les machines virtuelles), les vmbr permettent déjà une séparation claire au niveau L2 sans ajout de complexité.
+
+L’utilisation de VLAN aurait ici alourdi la configuration (gestion de trunks, tagging et dépendances supplémentaires) sans apporter de bénéfice réel dans ce contexte. Le routage et la segmentation logique sont ensuite assurés par OPNsense via des règles de pare-feu, ce qui permet de conserver une architecture simple tout en gardant un contrôle strict des flux réseau.
