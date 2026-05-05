@@ -71,4 +71,18 @@ Vous devez créer une règle distincte pour IPv4 et IPv6.
 <img width="1230" height="654" alt="a490ecb800eb44aebeafe39cc054a944" src="https://github.com/user-attachments/assets/5e631e7f-85e7-46a8-993a-bca63eb14875" />
 
 
+Enregistrez-vous sur la console Crowdsec : https://app.crowdsec.net/signup.
+
+Ajouter votre OPNsense à la console en vous connectant à la console OPNsense ou via SSH (l'utilisateur doit pouvoir effectuer des commandes sudo) et en copiant la commande d'enrôlement transmise sur la page Engine de Crowdsec.
+
+<img width="582" height="257" alt="a31af2b20e104c74968d0eee9cc3f328" src="https://github.com/user-attachments/assets/a1855ce3-49a4-40e3-a852-f45cdc038239" />
+
+Accepter ensuite l'enrôlement depuis l'interface de la console Crowdsec.
+
+Une fois l'enrôlement effectué, vous pourrez voir votre OPNsense dans la console.
+
+<img width="741" height="309" alt="98f4aaca85fe413589945065eb8fc625" src="https://github.com/user-attachments/assets/adac4851-1bea-46be-9f18-f952fdd65162" />
+
+Depuis la version 1.6.3, les réseaux IP privés sont mis en liste blanche par défaut. Cela signifie par exemple qu'une adresse IP d'un LAN qui est sur 192.168.x.y ne sera pas bloquée par une décision (les liste de blocage des communautés ne contiennent pas d'IP privées).
+
 
