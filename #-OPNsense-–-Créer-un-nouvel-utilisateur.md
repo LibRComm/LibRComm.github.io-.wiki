@@ -1,4 +1,4 @@
-## Créer un utiliateur:
+## Créer un utilisateur:
 
 Pour créer, ajouter des utilisateurs dans la console d'OPNsense, aller dans la partie **Système**, **Utilisateurs** et cliquer sur **"+"**.
 
