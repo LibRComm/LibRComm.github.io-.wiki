@@ -1,1 +1,58 @@
-A FAIRE
+## Configurer l'instance Wireguard:
+
+* Aller dans l'onglet **VPN**, sélectionner **Wireguard**, **Instances** et cliquer sur **"+"**.
+
+<img width="1070" height="367" alt="image" src="https://github.com/user-attachments/assets/714361d5-047d-4f6a-a155-3c615f37a88c" />
+
+* L'instance devrait être activée par défaut. Renseigner les champs suivants:
+   * Nom de votre instance.
+   * Générer une paire de clé en cliquant sur la roue crantée.
+   * Définissez le port d'écoute. Bien que le port UDP 51820 soit utilisé par défaut, il est recommandé d’en choisir un autre afin de réduire l’exposition aux scans automatisés (scan de ports connus).
+   * Préciser l'adresse du tunnel Wireguard et son cidr.
+
+* Sauvegarder et appliquer les changements.
+
+<img width="1216" height="623" alt="cb2b453edf68408395661ae150a45d0f" src="https://github.com/user-attachments/assets/f4daa64b-4aed-4129-b159-eb08d5b756eb" />
+
+<img width="1210" height="623" alt="image" src="https://github.com/user-attachments/assets/decddf5f-7072-4e18-852f-84d26fa8db2c" />
+
+* Ne pas oublier de cocher Activer Wireguard.
+
+<img width="874" height="400" alt="image" src="https://github.com/user-attachments/assets/267850ec-09b3-47f5-a036-bf8c8156dc51" />
+
+
+
+## Configurer l'interface réseau Wireguard:
+
+* Aller dans **Interfaces**, **Assignations**. Dans la partie **+ Assigner une nouvelle interface**, vous devriez voir l'interface que vous venez de créer en activant Wireguard, ajouter une description si besoin puis cliquer sur **Ajouter** puis **Sauvegarder**.
+
+<img width="788" height="431" alt="image" src="https://github.com/user-attachments/assets/08bc555b-06e3-4ce5-ae29-4386ec9a7083" />
+
+* Sélectionner ensuite cette nouvelle interface puis cocher **Activer l'interface** et **Empêcher la suppression de l'interface**.
+
+Il n'est pas nécessaire de configurer d'adresse IP sur l'interface. L'adresse du tunnel spécifiée lors de la configuration de l'instance sera automatiquement affectée à l'interface au redémarrage de Wireguard. 
+
+**Sauvegarder** et **appliquer** la configuration.
+
+<img width="866" height="277" alt="image" src="https://github.com/user-attachments/assets/763982b9-6d06-4d74-9b0d-8485bf9b92f5" />
+
+
+## Configurer Unbound DNS pour la nouvelle interface:
+
+* Si Unbound DNS est configuré pour toutes les interfaces comme c'est mon cas, il est simplement nécessaire de le redémarrer. Cela est necéssaire pour que le DNS fonctionne via le tunnel VPN.
+
+* Sinon vous pouvez ajouter votre interface en allant dans **Services**, **Unbound DNS**, **Général** et en la sélectionnant dans la liste déroulante. 
+
+Appliquer les changements. 
+
+<img width="1160" height="535" alt="image" src="https://github.com/user-attachments/assets/45caaf90-6a51-49a1-914d-029c170ae8f2" />
+
+* Votre réseau VPN devrait être ajouté automatiquement dans **Pare-feu**, **NAT**, **Sortant**, si vos règles NAT sont générées automatiquement.
+
+<img width="1065" height="424" alt="image" src="https://github.com/user-attachments/assets/be617713-7cad-4d25-a3f5-fa2cd9480ead" />
+
+
+## Créer les règles de pare-feu:
+
+
+  
