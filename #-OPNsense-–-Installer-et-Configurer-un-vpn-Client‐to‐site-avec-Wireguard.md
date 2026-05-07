@@ -54,5 +54,28 @@ Appliquer les changements.
 
 ## Créer les règles de pare-feu:
 
+Cela implique deux étapes:
+1. Créer une règle de pare-feu sur l'interface WAN pour permettre aux clients Wireguard de se connecter au serveur Wireguard sur OPNsense.
+
+Aller dans l'onglet **Pare-feu**, **Règles**, **WAN **et cliquez sur **"+"** pour ajouter votre règle.
+
+Configurez la comme ci-dessous et comme le précise la documentation d'OPNsense. 
+
+Sauvegarder votre règle et Appliquer les changements.
+
+<img width="870" height="646" alt="image" src="https://github.com/user-attachments/assets/9e5a85cb-c30c-42a3-a374-7f4c88a5922c" />
+
+
+
+2. Créer une règle de pare-feu pour permettre aux clients d'accéder au réseau interne.
+
+Aller dans l'onglet **Pare-feu**, **Règles**, **Wireguard Interface **et cliquez sur **"+"** pour ajouter votre règle.
+
+Sauvegarder votre règle et Appliquer les changements.
+
+<img width="871" height="711" alt="image" src="https://github.com/user-attachments/assets/7332eead-82b8-4f21-a937-da7e92bd0746" />
+
+
+## Configurer le client via l'application Wireguard:
 
   
