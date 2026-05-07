@@ -17,6 +17,8 @@ Le certificat TLS Proxmox se trouve sur n'importe quel PVE sous **/etc/pve/pve-r
 
 * L'assistant d'importation de certification démarre. Cliquer sur **Suivant** une première fois puis sur **Parcourir** à la page suivante afin de sélectionner votre fichier. **Sélectionner le dossier** dans lequel vous avez téléchargé le certificat précédemment, choisir **Tous les fichiers** pour visualiser votre certificat, **sélectionner le** puis cliquer sur **Ouvrir** et enfin sur **Suivant**.
 
+<img width="980" height="439" alt="17230a18bcb044fd9b07588225209834" src="https://github.com/user-attachments/assets/88225d3c-83ea-4300-b1b6-6e78a31fab05" />
+
 
 <img width="1187" height="567" alt="4cc44dd613244ed994c9894747ba148f" src="https://github.com/user-attachments/assets/613e3481-60cd-43d7-91e3-9d0c301330cc" />
 
