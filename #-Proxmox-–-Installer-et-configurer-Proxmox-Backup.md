@@ -81,24 +81,6 @@ Depuis le **Shell**, lancez une mise à jour:
 <img width="925" height="415" alt="3d4c75bb378149f1b2fcf383ace69ce7" src="https://github.com/user-attachments/assets/a44c7b07-bfa1-4816-85e5-949a491b6fcf" />
 
 
-## Configurer les accès utilisateurs et les permissions:
-
-Pour des raisons de sécurité, nous ne voulons pas utiliser l’utilisateur **root** pour effectuer les sauvegardes. Nous allons donc créer un utilisateur avec des droits restreints dédié à cette tâche.
-
-* Allez dans le menu **Configuration** puis **Access Control** et cliquez sur **Ajouter**:
-
-<img width="683" height="185" alt="f3039c5d050b4de3b06f9fe17322dea5" src="https://github.com/user-attachments/assets/46149961-acdd-4365-8dfd-a41ea9922efc" />
-
-* Saisissez un **nom d'utilisateur**, définissez un **mot de passe complexe** puis cliquez sur **Ajouter**:
-
-<img width="509" height="257" alt="531b5d32a7c74a9fb4511267b16adcab" src="https://github.com/user-attachments/assets/cd5a97a7-5d43-487c-a3fa-742be1ecc860" />
-
-* Aller ensuite sur **Permissions**, **Ajouter** et sélectionner **Permissions de l'utilisateur**.
-
-<img width="809" height="141" alt="7643002182c3421595f99daa5f021651" src="https://github.com/user-attachments/assets/c8a83964-d1bf-4c0f-a405-ac8693c6b96f" />
-
-Accorder les permissions souhaitées à votre utilisateur et cliquer sur **Ajouter**.
-
 
 ## Ajouter le Datastore:
 
@@ -191,5 +173,79 @@ Déterminer la planification du nettoyage (fréquence de nettoyage automatique d
 <img width="1000" height="466" alt="69628b396b094cac906fe7c438a4b698" src="https://github.com/user-attachments/assets/d1941d31-ff5e-440c-841b-34bae2d6da35" />
 
 
-## Connecter Proxmox VE à Proxmox Backup Server:
+
+## Configurer les accès utilisateurs et les permissions:
+
+Pour des raisons de sécurité, nous ne voulons pas utiliser l’utilisateur **root** pour effectuer les sauvegardes. Nous allons donc créer un utilisateur avec des droits restreints dédié à cette tâche.
+
+* Allez dans le menu **Configuration** puis **Access Control** et cliquez sur **Ajouter**:
+
+<img width="683" height="185" alt="f3039c5d050b4de3b06f9fe17322dea5" src="https://github.com/user-attachments/assets/46149961-acdd-4365-8dfd-a41ea9922efc" />
+
+* Saisissez un **nom d'utilisateur**, définissez un **mot de passe complexe** puis cliquez sur **Ajouter**:
+
+<img width="509" height="257" alt="531b5d32a7c74a9fb4511267b16adcab" src="https://github.com/user-attachments/assets/cd5a97a7-5d43-487c-a3fa-742be1ecc860" />
+
+* Sélectionnez le **datastore** que vous venez d’ajouter. Dans l’onglet **Permissions**, cliquez sur **Ajouter** puis sélectionner **Permissions de l'utilisateur**:
+
+<img width="1194" height="569" alt="8fb13914b8f04a0198df5cc26e83782d" src="https://github.com/user-attachments/assets/562df5bd-b2df-44ec-bbc3-02d42b282b71" />
+
+* Sélectionnez l’utilisateur nouvellement précédemment. Pour le rôle, choisissez **DatastorePowerUser** afin de limiter les droits au strict nécessaire :
+
+<img width="462" height="215" alt="6edea4ce2cae4983ae947e21c8703d99" src="https://github.com/user-attachments/assets/0746d2df-5484-4e28-b9c2-644c6a2ce94c" />
+
+
+## Connecter Proxmox Backup Server à votre PVE:
+
+* Sélectionner votre **Datastore** et cliquez sur **Afficher les informations de connexion**. Cela va permettre d’obtenir les informations nécessaires notamment le fingerprint à la connexion entre le PBS et Proxmox VE.
+
+<img width="456" height="435" alt="c9d679ec26884c2cb2418f2ba56865cb" src="https://github.com/user-attachments/assets/2bc606dc-68e6-4058-936d-21897b7caa20" />
+
+* Sur votre PVE, sélectionner **Datacenter**,**Storage**, puis **Add**. Sélectionner **Proxmox Backup Server** dans le menu déroulant.
+
+<img width="494" height="289" alt="8de3cbf04d024b9589e44ead9adf4bc3" src="https://github.com/user-attachments/assets/3dafba0c-9380-4e35-b52e-8860cc02d06a" />
+
+* Entrer les différentes informations demandées : donner un nom au nouveau Datastore, son ip, le nom d’un utilisateur avec les droits suffisants pour autoriser la connexion et son mot de passe, le nom du Datastore utilisé sur PBS et le fingerprint.
+
+<img width="595" height="311" alt="fb5e222de39c4a5f8d50bf4207070475" src="https://github.com/user-attachments/assets/3fab1abb-e116-4728-9e21-f66ef466b321" />
+
+
+
+## Configurer une tâche de sauvegarde:
+
+### Pour réaliser une sauvegarde immédiate: 
+
+* Sélectionner la vm que vous souhaitez sauvegarder, aller dans la partie **Backup** puis cliquer sur **Backup now**.
+
+* Dans la pop-up, vérifier le storage puis lancer le backup.
+
+<img width="1276" height="530" alt="71fdd017e61543fb9db4c53ed3f4337b" src="https://github.com/user-attachments/assets/d98c67b3-adc4-4b52-912b-9d53521e92d2" />
+
+
+### Planifier une sauvegarde:
+
+* Allez dans **Datacenter**, **Backup** puis cliquez sur **Add**.
+
+<img width="668" height="347" alt="5b659fca125b45c3aa02562f0a43b13e" src="https://github.com/user-attachments/assets/5c9a5461-8a8f-4e08-929b-df79eb055665" />
+
+* Créez une **tâche de sauvegarde** avec les paramètres suivants:
+
+   * **Storage** : le **Proxmox Backup Server** que vous avez configuré précédemment.
+   * **Schedule** : ici par exemple, chaque jour à **20h30**.
+   * **Selection mode** : Inclure les VMs sélectionnées.
+
+<img width="716" height="580" alt="81aa85c0943947528912a233fcde7809" src="https://github.com/user-attachments/assets/0ec30dfa-6d07-47bf-89a9-71656f67764f" />
+
+
+## Activer la vérification des sauvegardes:
+
+* Sur votre Proxmox Backup Server, sélectionner votre datastore, accédez à l’onglet **Vérifier les tâches** et cliquez sur **Ajouter** pour créer une nouvelle tâche de vérification.
+
+<img width="1025" height="607" alt="ab55ded49fd14462917053a3a43c7776" src="https://github.com/user-attachments/assets/86b69dad-f936-4582-97fe-7a7bee91910f" />
+
+* Dans cet exemple, je choisis d'exécuter une tâche de vérification **quotidiennement** et de revérifier les sauvegardes le lendemain (ne les gardant que 2 jours). Une fois les paramètres définis, cliquez sur **OK** pour appliquer les changements.
+
+<img width="639" height="249" alt="253385b9c4744ab7b86b0c56a1d7108a" src="https://github.com/user-attachments/assets/efe2bc84-4bfc-40e8-b56f-7feb08a05874" />
+
+
 
