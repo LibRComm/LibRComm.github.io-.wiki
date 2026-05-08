@@ -90,7 +90,8 @@ Créer les règles de pare-feu pour cette nouvelle interface :
 
 Reproduire l'opération en fonction des règles que vous souhaitez ajouter. Dans mon cas, j'ai dupliqué et adapté les règles: http, https, domain.
 
+
 Afin de bénéficier de DNS over TLS sur cette interface également, ne pas oublier de dupliquer et adapter le règle de redirection de port (**NAT Destination**).
 
-
+J'ai également créé deux règles pour bloquer l'accès au réseau LAN_Admin et au pare-feu.
 
