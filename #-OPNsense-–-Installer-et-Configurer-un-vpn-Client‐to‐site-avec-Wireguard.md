@@ -98,3 +98,21 @@ Renseigner les différents éléments comme dans l'exemple ci-dessous :
 
 ## Configurer le pair client via le serveur Wireguard:
   
+* Aller dans l'onglet **VPN**, **Wireguard**, **Pairs** puis cliquer sur **"+"** pour ajouter un pair. 
+
+* Renseigner les éléments demandés:
+   * Nom de la machine.
+   * Insérer la clé publique générée depuis l'application cliente.
+   * Entrer l'IP de votre machine (/32).
+   * Sélectionner l'instance Wireguard que vous avez créée.
+   * Sauvegarder et appliquer.
+
+* Tester la connexion. N'oubliez pas de configurer une règle de redirection de port sur la box de votre FAI pour rediriger les flux vers votre OPNsense.
+
+* Une fois la connexion établie entre le serveur et le client, vous devriez voir le nom de votre machine dans l'onglet Instances.
+
+<img width="874" height="280" alt="image" src="https://github.com/user-attachments/assets/fd6356be-6132-4ff4-966d-89f0f7dc0287" />
+
+* Lors de la connexion, si la valeur des données reçues et envoyées reste à 0, alors la poignée de main (handshake) ne doit pas fonctionner. 
+
+Vérifier si les clés publiques échangées entre le serveur et l'application sont correctes, si la redirection de port est fonctionnelle et si vos règles de pare-feu sont configurées correctement.
