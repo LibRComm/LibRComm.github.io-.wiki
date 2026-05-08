@@ -23,7 +23,9 @@ Mon homelab repose sur un mini PC NiPoGi AM06 Pro, équipé de :
 
 Afin de sécuriser et organiser mon infrastructure, j’ai choisi de la segmenter en utilisant plusieurs bridges réseau (vmbr) sur Proxmox.
 
-Disposant d'une petite infrastructure et ne souhaitant pas "alourdir" la configuration réseau, j'ai fait volontairement le choix de ne pas créer de vlans, les vmbr permettant dèjà l'isolation des domaines de diffusions. 
+Disposant d'une petite infrastructure, j'ai volontairement fait le choix d’utiliser des Linux bridges (vmbr) dans Proxmox plutôt que des VLAN afin de privilégier une architecture simple et lisible. 
+
+Avec un nombre limité de réseaux (un LAN administratif et un LAN pour les machines virtuelles), les vmbr permettent déjà une séparation claire au niveau L2, isolant les domaines de broadcast, sans ajout de complexité.
 
 
 ### 🖧 Bridges réseau: 
