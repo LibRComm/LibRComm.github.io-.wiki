@@ -58,6 +58,6 @@ Segmentation des services et environnements de test
 
 
 
-## CONCLUSION:
+## ✅ CONCLUSION:
 
 Ce projet est en constante évolution. De nouvelles technologies, services et configurations viendront enrichir l’infrastructure au fil du temps, toujours dans une logique d’apprentissage et de documentation.
