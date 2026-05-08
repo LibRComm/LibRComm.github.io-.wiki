@@ -78,4 +78,23 @@ Sauvegarder votre règle et Appliquer les changements.
 
 ## Configurer le client via l'application Wireguard:
 
+* Installer le client Wireguard puis configurer une nouvelle connexion en ajoutant un tunnel.
+
+<img width="868" height="601" alt="image" src="https://github.com/user-attachments/assets/9b952deb-6a04-4b47-9edb-a73a9dcf49d3" />
+
+* Attribuer un nom à votre connexion VPN. Enregistrer la clé publique générée par l'application cliente car elle devra être saisie sur le serveur Wireguard. 
+
+Renseigner les différents éléments comme dans l'exemple ci-dessous :
+
+<img width="724" height="236" alt="image" src="https://github.com/user-attachments/assets/70fcadd0-7a08-4710-a49b-355dc82de0a4" />
+
+   * **PrivateKey**: est générée automatiquement par l'application cliente Wireguard.
+   * **Address**: correspond à l'ip que vous voulez attribuer au pc en fonction du réseau défini dans le serveur.
+   * **DNS**: IP de votre serveur DNS ou de Cloudfare par exemple.
+   * **PublicKey**: clé publique du serveur Wireguard que vous pouvez retrouver dans votre instance.
+   * **AllowedIPs**: adresses IP des sous_réseaux accessibles via le tunnel VPN. 0.0.0.0/0 permet d'être en full tunnel, ça signifie que tout le trafic passe par le tunnel même pour accéder à internet.
+   * **Endpoint**: adresse IP du serveur, il faut préciser l'IP publique et le port utilisé.
+
+
+## Configurer le pair client via le serveur Wireguard:
   
