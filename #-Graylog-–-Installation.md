@@ -169,7 +169,7 @@ _**sudo systemctl start graylog-server.service**_
 
 # Se connecter à l'interface web:
 
-Lorsque vous vous connecterez pour la 1ère fois à l'interface web de Graylog, vous ne pourrez pas entrer le mot de passe que vous aviez défini lors de l'installation de Graylog. 
+Lorsque vous vous connecterez pour la 1ère fois à l'interface web de Graylog, vous ne pourrez pas entrer le mot de passe que vous aviez défini lors de l'installation. 
 
 vous devez utiliser les informations d'identification initiales qui se trouvent dans le fichier journal après le premier démarrage du service Graylog.
 
@@ -179,7 +179,7 @@ Vous verrez ceci:
 
 <img width="1014" height="337" alt="1f64ed079cb74384b30648a36a294508" src="https://github.com/user-attachments/assets/0b972622-7c56-4d27-bdc4-4364dfaf5c25" />
 
-Vous devez utiliser ces informations d'identification pour le contrôle en amont plutôt que le mot de passe administrateur que vous avez choisi ! Cette étape garantit que, si vous n’avez pas encore configuré HTTPS pour vous connecter à Graylog, votre mot de passe administratif n’est pas compromis.
+Vous devez utiliser ces informations d'identification pour le contrôle en amont plutôt que le mot de passe administrateur que vous avez choisi ! Cette étape garantit que, si vous n’avez pas encore configuré HTTPS pour vous connecter à Graylog, votre mot de passe administrateur n’est pas compromis.
 
 Pour les signatures ultérieures, vous pourrez utiliser le `password_secret` vous avez sélectionné lors de l'installation.
 
