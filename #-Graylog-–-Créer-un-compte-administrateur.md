@@ -1,6 +1,6 @@
 # Création d’un compte administrateur
 
-Après l’installation de Graylog, il est recommandé de créer un compte administrateur dédié afin d’éviter l’utilisation quotidienne du compte administrateur par défaut.
+Après avoir installé Graylog, il est recommandé de créer un compte administrateur dédié afin d’éviter l’utilisation quotidienne du compte administrateur par défaut.
 
 * Aller dans l'onglet **System/Overview** puis sélectionner **Users and Teams.**
 
