@@ -7,7 +7,7 @@ Dans le cadre de mon homelab, j’ai choisi de déployer Graylog en architecture
 
 J’ai également privilégié une installation native sur Ubuntu plutôt qu’un déploiement conteneurisé avec Docker. Cette approche me permet de mieux comprendre l’architecture de la stack Graylog, ses dépendances ainsi que l’administration des différents services associés.
 
-Une installation via Docker reste néanmoins possible et est documentée officiellement par Graylog.
+Une installation via Docker reste néanmoins possible et est officiellement documentée par Graylog.
 
 
 ## Environnement utilisé:
