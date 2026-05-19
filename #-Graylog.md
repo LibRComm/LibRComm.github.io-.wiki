@@ -7,3 +7,5 @@
 [Graylog Configurer TLS pour l'interface web](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Graylog-%E2%80%93-Configurer-TLS-pour-l'interface-web)
 
 [Configurer les journaux Windows avec NXLog](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Graylog-%E2%80%93-Configurer-les-journaux-Windows-avec-NXLog)
+
+[Configurer les journaux OPNsense](https://github.com/LibRComm/LibRComm.github.io-/wiki/%23-Graylog-%E2%80%93-Configurer-les-journaux-OPNsense)
