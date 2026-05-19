@@ -53,25 +53,27 @@
 
 <img width="670" height="417" alt="0070f5f8b40b48228ceb63d3b73bb6fc" src="https://github.com/user-attachments/assets/dd7f3bed-f541-4e6f-b261-3535cd5531f6" />
 
-     1. Donner un titre à votre stream.
+   * Donner un titre à votre stream.
 
 <img width="507" height="503" alt="a4e40ce994474345aaace610b3c704e0" src="https://github.com/user-attachments/assets/9d12b2dd-cbc1-42d5-882c-87ad48e9567b" />
 
-     1. Créer un nouvel index comme recommandé. Entrer les éléments ci-dessous et laisser les autres paramètres par défaut puis cliquer sur **Create Index set**.
+   * Créer un nouvel index comme recommandé. Entrer les éléments ci-dessous et laisser les autres paramètres par défaut puis cliquer sur **Create Index set**.
 
 <img width="404" height="501" alt="9155090af30449e38bd5c943aef721c1" src="https://github.com/user-attachments/assets/7edab530-2bb4-45a4-945c-dce614fbe50e" />
 
-     1. Aller sur la page de création de votre Stream et sélectionner l'index nouvellement créé puis cliquer sur **Next**.
+   * Aller sur la page de création de votre Stream et sélectionner l'index nouvellement créé puis cliquer sur **Next**.
 
 <img width="479" height="436" alt="bb4b2d6587b84f78a8faffb9ceca3fa0" src="https://github.com/user-attachments/assets/f3e6fd90-b539-45ac-9a07-00dab1803170" />
 
-     1. Cliquer sur **Start Input.**
+   * Cliquer sur **Start Input.**
 
 <img width="506" height="232" alt="3c1b07a85f3143f08fc28e5eb53f8f17" src="https://github.com/user-attachments/assets/9384e22b-500a-4f4d-a7d6-eca3bc5f6eb2" />
 
+
 <img width="512" height="396" alt="fbe3077beab448579684777a798dc89b" src="https://github.com/user-attachments/assets/4a4e532c-7a3c-4ae5-b5d8-2027242e3f79" />
 
-     1. Votre input devrait être à l'état **RUNNING**.
+
+   * Votre input devrait être à l'état **RUNNING**.
 
 <img width="1051" height="433" alt="faf947b9428b4658935110afc7c0ae1f" src="https://github.com/user-attachments/assets/5d167583-38e8-4b53-9d19-6dd90307ba06" />
 
