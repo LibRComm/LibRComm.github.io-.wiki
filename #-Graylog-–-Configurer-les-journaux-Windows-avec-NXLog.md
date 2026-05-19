@@ -126,6 +126,9 @@ Laisser les autres paramètres par défaut et cliquer sur **Create Index set**.
 <img width="1051" height="431" alt="6b71c715853c419f9548a78e51637869" src="https://github.com/user-attachments/assets/f5bc6eb4-5a6f-4a3e-8bbf-893e2db1a8ff" />
 
 
+* Connectez-vous en ssh sur votre serveur Graylog ou directement depuis la console de la vm et autoriser GELF sur le pare-feu ufw: _**sudo ufw allow 12201/udp**_.
+
+
 # Installer et configurer NXLog pour envoyer les journaux à Graylog:
 
 ## Installer NXLog sur votre machine Windows:
