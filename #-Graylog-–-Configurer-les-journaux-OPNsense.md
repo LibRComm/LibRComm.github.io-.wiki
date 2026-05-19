@@ -8,6 +8,8 @@
 
 3. Sélectionnez les journaux que vous souhaitez voir (Certains services nécessitent de sélectionner un paramètre au sein de ce service pour produire des journaux).
 
+Vous pouvez consulter la documentation officielle pour plus d'informations: https://go2docs.graylog.org/illuminate-current/content_packs/pfsense_firewall_security_content_pack.htm
+
 4. Le **Nom d'hôte** est l'IP de votre serveur Graylog.
 
 5. Définir un port. (Notez qu'il doit correspondre à une entrée Syslog dans Graylog et qu'il doit être supérieur à 1024 car les ports réseau de **0 à 1023** sont des **ports privilégiés** pour des processus ayant des privilèges élevés).
