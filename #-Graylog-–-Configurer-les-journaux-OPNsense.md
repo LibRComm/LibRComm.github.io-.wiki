@@ -35,7 +35,7 @@ Vous pouvez consulter la documentation officielle pour plus d'informations: http
 <img width="563" height="127" alt="8157cdd894324ba396496d553dbcbab5" src="https://github.com/user-attachments/assets/50c57d72-0b24-4e3f-8c04-cb6f34f6b604" />
 
 
-   * Entrez les paramètres d'entrée dans la fenêtre de dialogue. Par exemple, pour créer une nouvelle entrée GELF UDP :
+   * Entrez les paramètres d'entrée dans la fenêtre de dialogue. Par exemple, pour créer une nouvelle entrée Syslog UDP :
 
      1.Sélectionnez votre noeud Graylog.
 
