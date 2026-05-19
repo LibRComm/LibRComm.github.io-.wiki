@@ -166,6 +166,19 @@ _**sudo systemctl start graylog-server.service**_
 * Vérifier le service graylog: _**sudo systemctl status graylog-server.service**_
 
 
+## Configuration du pare-feu UFW:
+
+* Autoriser SSH si nécessaire et pas déjà fait: _**sudo ufw allow 22/tcp**_.
+
+* Autoriser l'interface Graylog: _**sudo ufw allow 9000/tcp**_.
+
+* Interdire toutes les connexions entrantes: _**sudo ufw default deny incoming**_.
+
+* Autoriser les connexions sortantes: _**sudo ufw default allow outgoing**_.
+
+* Activer le pare-feu: _**sudo ufw enable**_.
+
+
 
 # Se connecter à l'interface web:
 
