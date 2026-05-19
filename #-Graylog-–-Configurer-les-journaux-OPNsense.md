@@ -1,4 +1,4 @@
-# Configuration d'OPNsense:
+## Configuration d'OPNsense:
 
 1. Activez la journalisation à distance sur pfSense/OPNsense et configurez votre cible de journalisation.
 
@@ -21,7 +21,7 @@
 <img width="761" height="240" alt="4343a78cc0a847cab7961db36eeede33" src="https://github.com/user-attachments/assets/1067fa15-80fb-4b2f-a541-0d476e02d7b6" />
 
 
-# Configuration de Graylog:
+## Configuration de Graylog:
 
 1.Connectez-vous à votre serveur Graylog pour ouvrir le port 1514: __**sudo ufw allow 1514/udp**__
 
@@ -78,7 +78,7 @@
 <img width="1051" height="433" alt="faf947b9428b4658935110afc7c0ae1f" src="https://github.com/user-attachments/assets/5d167583-38e8-4b53-9d19-6dd90307ba06" />
 
 
-# Ajouter une régle de pare-feu dans votre OPNsense:
+## Ajouter une régle de pare-feu dans votre OPNsense:
 
 * Connectez-vous à OPNsense.
 
