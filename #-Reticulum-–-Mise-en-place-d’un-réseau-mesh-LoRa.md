@@ -1,4 +1,4 @@
-Dans le cadre de cette expérimentation autour de Reticulum Network Stack, j’ai acheté deux cartes LoRa32 V3 afin de mettre en place un réseau mesh LoRa fonctionnel.
+Dans le cadre de cette expérimentation autour de Reticulum, j’ai acheté deux cartes LoRa32 V3 afin de mettre en place un réseau mesh LoRa fonctionnel.
 Ce tutoriel présente l’installation et la configuration de Reticulum sur ces équipements, ainsi que l’utilisation de l’application mobile Sideband et de MeshChat pour tester la connectivité et les échanges entre les différents nœuds du réseau.
 
 L’objectif est de découvrir le fonctionnement des communications mesh décentralisées, résilientes et indépendantes des infrastructures réseau traditionnelles.
@@ -170,5 +170,129 @@ Si le Heltec n'indique que la version du firmware, c'est que le RNode ne fonctio
 * En appuyant sur le symbole Nœud en haut de l'écran, on peut voir le statut du RNode:
 
 <img width="294" height="405" alt="eb7f620a8b054a27af13c61f90e19ff8" src="https://github.com/user-attachments/assets/9786787b-76dc-47f2-ba8f-90e6f909542e" />
+
+
+## Modifier le nom de votre noeud:
+
+Aller dans le menu, sélectionner **préférences** puis modifier le **Display Name**.
+
+Fermer l'application depuis le menu puis la redémarrer pour que les changements prennent effet.
+
+
+## S'annoncer sur le réseau:
+
+* Appuyer sur le symbole qui ressemble à un symbole wifi en haut de l'écran pour envoyer votre annonce sur le réseau.
+
+<img width="273" height="400" alt="05ff49e3d9984c27b246afed8b8814a3" src="https://github.com/user-attachments/assets/0bc4cb8b-7e1c-473a-a781-85371da2da2e" />
+
+* L'annonce a été envoyée.
+
+<img width="220" height="333" alt="66492f6419f34284bd0a7057b1018116" src="https://github.com/user-attachments/assets/689c2c08-59e5-4327-8207-df962e3fb57d" />
+
+
+## Comment voir les noeuds qui sont visibles sur le réseau:
+
+Dans le menu, sélectionner **Annonce Stream**.
+
+Chaque fois qu'une annonce sera reçue, elle s'affichera dans le flux d'annonce.
+
+<img width="257" height="332" alt="2b0ae5eeb3f84be08803ee2734c160fe" src="https://github.com/user-attachments/assets/f1f987a2-9646-4c5d-abfb-a66bee90bb63" />
+
+
+## Activer les métriques avancées:
+
+Aller dans la partie **Préférences**, cela affichera le RSSI (**Received Signal Strength Indicator** = Indicateur de Puissance du Signal Reçu) et le SNR (**Signal-to-Noise Ratio** = Rapport Signal/Bruit) sur le RNode.
+
+<img width="232" height="301" alt="b4a2d85e22544ece84f5e4c72c8e3a6b" src="https://github.com/user-attachments/assets/e2ed0eb8-01ed-4e11-9c0e-894955cc8382" />
+
+
+# Installation et configuration de Reticulum:
+
+## Préparation du PC:
+
+* Mettre à jour les paquets : _**sudo apt update && sudo apt upgrade -y**_
+
+* Installer les dépendances nécessaires : _**sudo apt install python3 python3-pip python3-cryptography python3-serial**_
+
+* Installer Reticulum : _**pip install rns --break-system-packages**_ puis _**pip install -U pip rns --break-system-packages**_
+
+* Ajouter la variable d'environnement : _**sudo nano /etc/environment**_ puis ajouter _**:/home/harold.local/bin/rnsd**_ à la fin de la liste. 
+
+* Actualiser les variables d’environnement avec la commande : _**source /etc/environment**_
+
+* Vérifier que la modification a bien été prise en compte: _**echo $PATH**_.
+
+* Vérifier l'installation : _**rnsd --version**_
+ 
+* Exécutez _**rnsd**_ si rien ne se passe lancer _**pipx install rns**_ puis _**pipx ensurepath**_
+
+* Entrer **rnsd --version**, si toujours rien, c'est un pb de PATH, entrer alors **echo 'export PATH=$PATH:$HOME/.local/bin' >> ~/.bashrc** puis **source ~/.bashrc** pour appliquer les changements.
+
+* Réessayer la commande _**rnsd --version**_.
+
+<img width="1121" height="64" alt="8eec74ea-cc37-4d64-a875-3ef6d200586e" src="https://github.com/user-attachments/assets/3198f8d9-d550-4c8a-a082-200ea1cf9ff0" />
+
+<img width="607" height="87" alt="9f7057023cd145bba19b769d81c09e3c" src="https://github.com/user-attachments/assets/54a85e2f-5f92-4acc-80fc-fd944736296a" />
+
+
+## Identifier le port du Heltec:
+
+* Ajouter votre utilisateur au groupe dialout pour que Reticulum puisse parler avec le Heltec : _**sudo usermod -aG dialout $USER**_ puis se déconnecter pour appliquer les changements.
+
+* Voir les ports disponibles AVANT de brancher : ****ls -l /dev/tty****
+
+* Branchez l'Heltec V3 et voir les ports disponibles APRÈS branchement : _**ls -l /dev/tty**_
+
+Si vous voyez `/dev/ttyUSB0` apparaître, il s'agit de votre port. Notez le.
+
+* Vérifier que le firmware RNode est bien présent : _**rnodeconf -i /dev/ttyUSB0**_. 
+
+Si besoin de reflasher, entrer _**rnodeconf /dev/ttyUSB0 --autoinstall**_.
+
+
+## Créer ou modifier le fichier de configuration:
+
+* Le fichier de configuration est situé dans **/home/utilisateur/.reticulum**.
+
+* Editer le avec la commande _**nano /home/utilisateur/.reticulum/config**_.
+
+* Entrer ou modifier les éléments de configuration comme ci-dessous (adapter les paramètres de fréquence ...à votre réseau):
+
+<img width="514" height="608" alt="0b5fd54571a0490c941122c834cdc686" src="https://github.com/user-attachments/assets/ba8dad68-0b21-4807-9074-879bd8bef96c" />
+
+* Sauvegarder puis quitter.
+
+* Redémarrer le daemon en mode verbeux: _**rnsd -vvv**_
+
+* S'il y a des messages d'erreur comme **invalid bandwith** et **spreading factor,** vérifier qu'il n'y ait pas de faute de frappe dans le fichier de configuration.
+
+* Sinon Assurez-vous de voir **"Started rnsd version x.x.x"**:
+
+<img width="833" height="215" alt="c04c3ff2-1619-4d3a-aae3-88eb12ec654f" src="https://github.com/user-attachments/assets/2593c726-34ad-40dc-8293-045050df7a18" />
+
+* Si tout est bon, fermer rnsd avec **ctrl+C** puis lancer _**rnsd &**_ pour que Reticulum tourne en arrière plan, cela permet notamment de pouvoir lancer d'autres commandes comme _**rnstatus**_.
+
+* Pour fermer le processus en arrière plan : entrer _**pgrep rnsd**_ puis _**kill 12345**_.
+
+
+# Installation de Meshchat:
+
+* Télécharger l'AppImage depuis le github de Liam Cottle : https://github.com/liamcottle/reticulum-meshchat/releases
+
+* Rendre l'application exécutable : **chmod +x ReticulumMeshchat-v2.3.0-linux.AppImage**
+
+* Lancer l'application en double-cliquant dessus ou en lançant la commande **./ReticulumMeshchat-v2.3.0-linux.AppImage**
+
+* Si ça ne fonctionne pas, ouvrez un terminal depuis le dossier où se situe l'application et lancer l'application sans sandbox avec la commande : **./ReticulumMeshchat-v2.3.0-linux.AppImage --no-sandbox**
+
+* Dans la partie **Interfaces**, on peut voir que l'interface RNode est déjà activée et connectée.
+
+* Dans la partie **My Identity, **peer-anonymous** est indiqué par défaut, vous pouvez modifier le nom.
+
+* En dessous, il y a la partie **Announce** qui est désactivée par défaut, vous pouvez le modifier et lancer une annonce à tout moment en cliquant sur **Announce Now**.
+
+* Depuis l'aplication Sideband, vous devriez votre l'annonce que vous venez d'envoyer depuis Meshchat. 
+
+Vous pouvez désormais envoyer des messages entre les deux applications (sideband et Meshchat) sans dépendre du Wi-Fi, d’un réseau Ethernet ou des données mobiles.
 
 
