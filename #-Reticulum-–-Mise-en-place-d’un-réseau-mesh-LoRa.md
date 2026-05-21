@@ -277,7 +277,7 @@ Si besoin de reflasher, entrer _**rnodeconf /dev/ttyUSB0 --autoinstall**_.
 
 # Installation de Meshchat:
 
-* Télécharger l'AppImage depuis le github de Liam Cottle : https://github.com/liamcottle/reticulum-meshchat/releases
+* Sur votre PC, télécharger l'AppImage depuis le github de Liam Cottle : https://github.com/liamcottle/reticulum-meshchat/releases
 
 * Rendre l'application exécutable : **chmod +x ReticulumMeshchat-v2.3.0-linux.AppImage**
 
