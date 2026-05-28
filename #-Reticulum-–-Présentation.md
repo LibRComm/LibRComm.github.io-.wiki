@@ -1,6 +1,6 @@
 # Qu'est ce que Reticulum ?
 
-Reticulum Network Stack (RNS) est un protocole de communication moderne, sécurisé et décentralisé. Contrairement aux réseaux traditionnels basés sur TCP/IP, qui reposent sur des infrastructures centralisées (FAI, serveurs, relais cellulaires), Reticulum permet de créer des réseaux directs, chiffrés et résilients entre différents appareils, sans infrastructure préalable. On parle alors de réseau mesh.
+Reticulum Network Stack (RNS) est un protocole de communication moderne, sécurisé et décentralisé créé par Mark Qvist ([markqvist.github.io/Reticulum](https://markqvist.github.io/Reticulum)). Contrairement aux réseaux traditionnels basés sur TCP/IP, qui reposent sur des infrastructures centralisées (FAI, serveurs, relais cellulaires), Reticulum permet de créer des réseaux directs, chiffrés et résilients entre différents appareils, sans infrastructure préalable. On parle alors de réseau mesh.
 
 L’objectif est de pouvoir maintenir des communications même dans des environnements isolés ou dégradés : absence d’accès Internet, coupure électrique, indisponibilité des réseaux mobiles, etc. Tant que des appareils compatibles peuvent communiquer entre eux (LoRa, Wi-Fi, Ethernet, Bluetooth…), le réseau peut continuer à fonctionner.
 
